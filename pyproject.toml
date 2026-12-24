@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exitcheck"
+version = "0.1.0"
+description = "Check whether an IP exit looks residential and clean, or like a flagged proxy/datacenter address"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "jordanmiller2026" }]
+keywords = ["ip", "proxy", "vpn", "residential", "dnsbl", "networking", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.scripts]
+exitcheck = "exitcheck.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/jordanmiller2026/exitcheck"
+Issues = "https://github.com/jordanmiller2026/exitcheck/issues"
+
+[tool.setuptools]
+packages = ["exitcheck"]
